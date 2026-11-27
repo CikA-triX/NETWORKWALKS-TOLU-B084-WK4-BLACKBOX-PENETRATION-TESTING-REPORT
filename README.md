@@ -202,8 +202,6 @@ The login told me when a username did not exist.
 
 ## Evidence
 
-Use these 18. Delete the other 20+ duplicates. Crop out any PHPSESSID cookie before upload.
-
 **Recon (6):**
 1. [whois](images/01-whois.png)
 2. [dnsrecon - SPF / DMARC](images/02-dnsrecon.png)
