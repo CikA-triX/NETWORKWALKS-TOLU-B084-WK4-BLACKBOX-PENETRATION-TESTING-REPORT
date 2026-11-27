@@ -85,7 +85,7 @@ Downloaded the lab reports found in the patient area, tested their PDF password 
 **What happened:**
 Entering unexpected characters into the patient login username field returned a verbose MySQL error message. That told me the input was going straight into a database query.
 
-Using Burp Suite Intruder with a SQL injection wordlist provided in Week 3, one crafted login request returned `302 Found → Location: portal.php`, while normal invalid logins returned `200` with the login page again. That 302 is the bypass — I reached the authenticated portal without valid credentials.
+Using Burp Suite Intruder with a SQL injection wordlist provided in Week 3, one crafted login request returned `302 Found → Location: portal.php`, while normal invalid logins returned `200` with the login page again. That 302 is the bypass, I reached the authenticated portal without valid credentials.
 
 **Proof:**
 - `POST /patient/login.php` with invalid user -> 200, "Username not found"
