@@ -91,7 +91,7 @@ Using Burp Suite Intruder with a SQL injection wordlist provided in Week 3, one 
 - `POST /patient/login.php` with invalid user -> 200, "Username not found"
 - `POST /patient/login.php` with unexpected input -> 200, verbose `mysqli_query(): You have an error in your SQL syntax...`
 - `POST /patient/login.php` with crafted input via Intruder -> 302 -> `portal.php`
-- `GET /patient/portal.php` after bypass → 200, "My lab reports" - 3 reports listed
+- `GET /patient/portal.php` after bypass -> 200, "My lab reports" - 3 reports listed
 
 **Impact:** Complete authentication bypass. Attacker can access any patient's lab reports.
 
