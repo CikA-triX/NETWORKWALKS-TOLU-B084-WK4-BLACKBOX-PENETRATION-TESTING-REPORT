@@ -200,34 +200,4 @@ The login told me when a username did not exist.
 
 ---
 
-## Evidence
-
-**Recon (6):**
-1. [whois](images/01-whois.png)
-2. [dnsrecon - SPF / DMARC](images/02-dnsrecon.png)
-3. [WhatWeb](images/03-whatweb.png)
-4. [curl -I - LiteSpeed header](images/04-curl-headers.png)
-5. [nmap - open ports](images/05-nmap-scan.png)
-6. [Homepage](images/06-homepage.png)
-
-**Exploitation (6):**
-7. [Burp History - `/patient/portal.php` - 302 to login](images/15-burp-history.png)
-8. [Login - "Username not found" - Enumeration](images/07-login-enumeration.png)
-9. [Login - Verbose SQL error (crop query, show error line only)](images/08-login-sql-error.png)
-10. [Burp Intruder — one request -> 302 to portal.php (crop payload column)](images/09-burp-intruder-302.png)
-11. [Portal page - "My lab reports" - blur patient names](images/10-portal-my-reports.png)
-12. [Downloads folder - 3 PDFs listed](images/11-downloads-3-pdfs.png)
-
-**Cracking (3):**
-13. [Hash Calculator - Report 1](images/12-hash-calculator.png)
-14. [Cracker - Report 1 CRACKED](images/13-cracker-report1.png)
-15. [Cracker - Report 3 CRACKED](images/14-cracker-report3.png)
-
-**Data Exposure (3):**
-16. [`/patient/` - Directory listing](images/16-patient-dir-listing.png)
-17. [`/old/` - Directory listing](images/17-old-dir-listing.png)
-18. [`/old/mediroza_db_backup_2019.sql`](images/18-backup-headers.png)
-
----
-
 *End of Report - Mediroza Hospital Black-Box Pentest - Networkwalks Week 4*
